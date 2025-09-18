@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    transition: 0.375s;
+    font-family: 'poppins';
+}
+
+body {
+    background: linear-gradient(90deg, rgb(213, 211, 211), rgb(68, 138, 237));
+}
+
+.appcontainer {
+    background-color:  rgb(213, 211, 211);
+    width: 40vw;
+    padding: 0 1em;
+    background-color: white;
+    padding: 2em;
+    margin: 5em auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px grey;
+    overflow: hidden;
+}
+
+.appcontainer::before,
+.appcontainer::after {
+    clear: both;
+}
+
+.question {
+    text-align: left;
+    font-weight: bold;
+    margin: 10px 0;
+    border-radius: 8px;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    background-color: rgb(0, 106, 255);
+    box-shadow: 1px 1px 2px black;
+}
+
+.reponses {
+    margin-top: 1em;
+}
+
+.reponses ul {
+    list-style: none;
+    font-size: 1.5em;
+}
+
+.reponses ul li {
+    position: relative;
+    right: 4%;
+    border: 3px solid rgb(157, 192, 241);
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reponses ul li:hover {
+    border: 3px solid rgb(0, 106, 255);
+}
+
+.reponses ul li::before {
+    content: var(--box-content, '');
+    width: 2em;
+    height: 2em;
+    background-color: rgb(157, 192, 241);
+    border-radius: 5px;
+    border: none;
+    display: inline-block;
+    text-align: center;
+    line-height: 2em;
+    /* pour centrer du texte */
+    margin-right: 1em;
+}
+
+.stylecorrection {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+
+button {
+    margin-top: 1em;
+    width: 8em;
+    padding: 0.8em 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: white;
+    box-shadow: 1px 1px 2px black;
+}
+
+.lesboutons{
+    display: flex;
+    justify-content: space-between;
+}
+.next {
+    margin-right: 0.8em;
+    background-color: rgb(3, 198, 3);
+}
+
+.reset {
+    margin-left: 0.8em;
+    background-color: orange;
+}
+
+.reset:hover {
+    background-color: rgb(255, 136, 0);
+}
+
+.next:hover{
+    background-color: green;
+}
+.scoredisplay{
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+    border: 1px solid  rgb(0, 106, 255);
+    background-color: rgb(157, 192, 241);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.etape{
+    width: 4em;
+    height: 2em;
+    border: 2px solid  rgb(0, 106, 255);
+    background-color: rgb(157, 192, 241);
+    border-radius: 5px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.score{
+    text-align: center;
+}
+.socre h2{
+    padding: 1em;
+}
+.score h2 span{
+    text-align: center;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: aquamarine;
+    border: 1px solid black;
+}
+.score p{
+    font-size: 1.2em;
+}
+.bgred{
+    background-color: red;
+}
+/* .progress-bar{
+    transition:1s width linear;
+} */
